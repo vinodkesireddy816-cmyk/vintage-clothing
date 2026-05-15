@@ -63,6 +63,7 @@
       display:flex;
       align-items:center;
       gap:30px;
+      
     }
 
     .nav-links a{
@@ -72,6 +73,7 @@
       font-weight:500;
       position:relative;
       transition:0.3s;
+      margin-right:20px;
     }
 
     .nav-links a::after{
@@ -132,7 +134,10 @@
     .dropdown-menu a:hover{
       background:#f5e6d3;
     }
-
+.dropdown {
+  margin-top:28px;
+  margin-left:20px;
+}
     .dropdown:hover .dropdown-menu{
       opacity:1;
       visibility:visible;
@@ -145,6 +150,7 @@
       display:flex;
       align-items:center;
       gap:14px;
+      margin-left:20px;
     }
 
     .small-btn{
