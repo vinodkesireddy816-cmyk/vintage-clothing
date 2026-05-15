@@ -14,64 +14,128 @@ body{
 
 /* HEADER */
 
-.header{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:20px 8%;
-  background:#f5e6d3;
-  position:sticky;
-  top:0;
-}
+ .header{
+      width:100%;
+      background:#f8f1e7;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:18px 7%;
+      border-bottom:1px solid #d6b98c;
+    }
 
-.logo{
-  font-size:28px;
-  font-family:'Playfair Display',serif;
-  font-weight:700;
-}
+    /* LOGO */
+    .logo{
+      font-size:38px;
+      font-weight:700;
+      color:#2b1d16;
+      margin-right:20px;
+    }
 
-.navbar{
-  display:flex;
-  gap:25px;
-}
+    .logo span{
+      color:#b87333;
+    }
 
-.navbar a{
-  text-decoration:none;
-  color:#2b1d16;
-  font-weight:500;
-}
+    /* NAVBAR */
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:28px;
+    }
 
-.header-icons{
-  display:flex;
-  align-items:center;
-  gap:15px;
-}
+    .nav-links a{
+      text-decoration:none;
+      color:#2b1d16;
+      font-size:17px;
+      font-weight:500;
+      transition:0.3s;
+      margin-right:10px;
+    }
 
-.header-icons i{
-  font-size:18px;
-  cursor:pointer;
-}
+    .nav-links a:hover{
+      color:#b87333;
+    }
 
-/* BUTTONS */
+    /* DROPDOWN */
+    .dropdown{
+      position:relative;
+    }
 
-.btn-primary{
-  background:#5c4033;
-  color:white;
-  border:none;
-  padding:12px 22px;
-  border-radius:8px;
-  cursor:pointer;
-  font-weight:600;
-}
+    .dropdown-menu{
+      position:absolute;
+      top:40px;
+      left:0;
+      background:#fff;
+      width:220px;
+      border-radius:12px;
+      box-shadow:0 8px 25px rgba(0,0,0,0.12);
+      padding:12px 0;
+      opacity:0;
+      visibility:hidden;
+      transform:translateY(10px);
+      transition:0.3s ease;
+      z-index:100;
+    }
 
-.btn-secondary{
-  background:transparent;
-  border:1px solid #5c4033;
-  padding:12px 22px;
-  border-radius:8px;
-  cursor:pointer;
-  font-weight:600;
-}
+    .dropdown-menu a{
+      display:block;
+      padding:12px 20px;
+      font-size:15px;
+      color:#2b1d16;
+    }
+
+    .dropdown-menu a:hover{
+      background:#f5e6d3;
+      color:#b87333;
+    }
+
+    /* SHOW DROPDOWN ON HOVER */
+    .dropdown:hover .dropdown-menu{
+      opacity:1;
+      visibility:visible;
+      transform:translateY(0);
+    }
+
+    /* RIGHT SIDE BUTTONS */
+    .header-buttons{
+      display:flex;
+      align-items:center;
+      gap:16px;
+    }
+
+    .small-btn{
+      width:62px;
+      height:42px;
+      border:none;
+      border-radius:30px;
+      background:#c6812f;
+      color:#fff;
+      font-size:15px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .small-btn:hover{
+      background:#8b5a2b;
+    }
+
+    .login-btn{
+      padding:14px 34px;
+      border:none;
+      border-radius:40px;
+      background:#c6812f;
+      color:#fff;
+      font-size:17px;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .login-btn:hover{
+      background:#8b5a2b;
+    }
+
 
 /* HERO */
 
