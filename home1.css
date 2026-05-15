@@ -1,0 +1,297 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:#f5e6d3;
+  color:#2b1d16;
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:#f5e6d3;
+  position:sticky;
+  top:0;
+}
+
+.logo{
+  font-size:28px;
+  font-family:'Playfair Display',serif;
+  font-weight:700;
+}
+
+.navbar{
+  display:flex;
+  gap:25px;
+}
+
+.navbar a{
+  text-decoration:none;
+  color:#2b1d16;
+  font-weight:500;
+}
+
+.header-icons{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.header-icons i{
+  font-size:18px;
+  cursor:pointer;
+}
+
+
+
+
+/* HERO TWO */
+
+.hero-two{
+  height:100vh;
+  background:url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b');
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:0 20px;
+}
+
+.hero-overlay{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+}
+
+.hero-two-content{
+  position:relative;
+  z-index:2;
+  max-width:850px;
+  color:white;
+}
+
+.hero-two-content span{
+  letter-spacing:4px;
+  font-size:14px;
+}
+
+.hero-two-content h1{
+  font-size:90px;
+  line-height:1.1;
+  margin:25px 0;
+  font-family:'Playfair Display',serif;
+}
+
+.hero-two-content p{
+  font-size:18px;
+  line-height:1.8;
+  max-width:700px;
+  margin:auto;
+  margin-bottom:40px;
+}
+
+.hero-two-buttons{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+/* FEATURE STRIP */
+
+.feature-strip{
+  background:#1e1e1e;
+  color:white;
+  padding:25px 8%;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:30px;
+  text-align:center;
+}
+
+.feature-item i{
+  font-size:22px;
+  margin-bottom:15px;
+}
+
+/* SPLIT COLLECTION */
+
+.split-collection{
+  padding:120px 8%;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+  background:#fffaf5;
+}
+
+.split-image img{
+  width:100%;
+  border-radius:18px;
+}
+
+.split-content span{
+  letter-spacing:3px;
+  color:#b86b3d;
+  font-size:13px;
+}
+
+.split-content h2{
+  font-size:64px;
+  margin:20px 0;
+  font-family:'Playfair Display',serif;
+}
+
+.split-content p{
+  line-height:1.9;
+  margin-bottom:35px;
+}
+
+/* TRENDING */
+
+.trending{
+  padding:120px 8%;
+  background:#f5e6d3;
+}
+
+.section-heading{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.section-heading span{
+  letter-spacing:3px;
+  color:#b86b3d;
+  font-size:13px;
+}
+
+.section-heading h2{
+  font-size:60px;
+  margin-top:15px;
+  font-family:'Playfair Display',serif;
+}
+
+.trending-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+.trending-card{
+  background:white;
+  border-radius:18px;
+  overflow:hidden;
+  transition:0.4s;
+}
+
+.trending-card:hover{
+  transform:translateY(-10px);
+}
+
+.trending-card img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+}
+
+.trending-info{
+  padding:25px;
+}
+
+.trending-info h3{
+  font-size:26px;
+  margin-bottom:10px;
+  font-family:'Playfair Display',serif;
+}
+
+/* TIMELINE */
+
+.timeline-section{
+  padding:120px 8%;
+  background:#fffaf5;
+}
+
+.timeline{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:25px;
+}
+
+.timeline-box{
+  background:#f5e6d3;
+  padding:40px;
+  border-radius:18px;
+  text-align:center;
+}
+
+.timeline-box h3{
+  font-size:36px;
+  margin-bottom:20px;
+  font-family:'Playfair Display',serif;
+}
+
+/* EDITORIAL LOOKBOOK */
+
+.editorial-lookbook{
+  padding:120px 8%;
+}
+
+.editorial-grid{
+  columns:2 300px;
+  gap:20px;
+}
+
+.editorial-grid img{
+  width:100%;
+  margin-bottom:20px;
+  border-radius:16px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+  .hero-two-content h1{
+    font-size:60px;
+  }
+
+  .split-collection{
+    grid-template-columns:1fr;
+  }
+
+  .split-content h2{
+    font-size:46px;
+  }
+
+  .section-heading h2{
+    font-size:42px;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .hero-two-content h1{
+    font-size:42px;
+  }
+
+  .split-content h2{
+    font-size:38px;
+  }
+
+  .section-heading h2{
+    font-size:34px;
+  }
+
+  
