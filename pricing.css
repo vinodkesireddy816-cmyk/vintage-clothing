@@ -27,13 +27,17 @@ width:100%;
       border-bottom:1px solid rgba(184,115,51,0.2);
     }
 
-    .logo{
-      font-size:40px;
-      font-weight:700;
+     .logo{
+      font-size:20px;
+      font: weight 400px;
       font-family:'Playfair Display',serif;
+      white-space: nowrap;
     }
-
-    .logo span{
+     .logo a{
+      text-decoration:none;
+      color:#2b1d16;
+    }
+    .logo a span{
       color:#b87333;
     }
 
@@ -178,7 +182,7 @@ width:100%;
 
     .hero{
       width:100%;
-      height:85vh;
+      height:90vh;
       background:
       linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
       url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1400&auto=format&fit=crop');
@@ -507,3 +511,230 @@ width:100%;
       color:#5a4639;
       line-height:1.8;
     }
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+body.dark-mode{
+  background:#111;
+  color:#fff;
+}
+
+/* HEADER */
+
+body.dark-mode .header{
+  background:rgba(20,20,20,0.95);
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+body.dark-mode .logo a{
+  color:#fff;
+}
+
+body.dark-mode .nav-links a{
+  color:#fff;
+}
+
+body.dark-mode .dropdown-menu{
+  background:#1e1e1e;
+}
+
+body.dark-mode .dropdown-menu a{
+  color:#fff;
+}
+
+body.dark-mode .dropdown-menu a:hover{
+  background:#333;
+}
+
+/* HERO */
+
+body.dark-mode .hero{
+  background:
+  linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1400&auto=format&fit=crop');
+  background-size:cover;
+  background-position:center;
+}
+
+/* PRICING */
+
+body.dark-mode .pricing{
+  background:#181818;
+}
+
+body.dark-mode .section-title h2{
+  color:#fff;
+}
+
+body.dark-mode .section-title p{
+  color:#ccc;
+}
+
+body.dark-mode .pricing-card{
+  background:#222;
+  border:1px solid #333;
+}
+
+body.dark-mode .pricing-card h3{
+  color:#fff;
+}
+
+body.dark-mode .pricing-card p,
+body.dark-mode .pricing-card ul li{
+  color:#ccc;
+}
+
+body.dark-mode .pricing-card.active{
+  background:#000;
+}
+
+body.dark-mode .pricing-card.active p,
+body.dark-mode .pricing-card.active ul li{
+  color:#eee;
+}
+
+/* FEATURES */
+
+body.dark-mode .features{
+  background:#1a1a1a;
+}
+
+body.dark-mode .feature-box{
+  background:#222;
+  border-left:5px solid #b06b3f;
+}
+
+body.dark-mode .feature-box h3{
+  color:#fff;
+}
+
+body.dark-mode .feature-box p{
+  color:#ccc;
+}
+
+/* BUTTONS */
+
+body.dark-mode .btn,
+body.dark-mode .hero-btn{
+  background:#b06b3f;
+}
+
+body.dark-mode .btn:hover,
+body.dark-mode .hero-btn:hover{
+  background:#fff;
+  color:#111;
+}
+
+/* FOOTER */
+
+body.dark-mode .footer{
+  background:#000;
+}
+
+
+
+/* ========================= */
+/* RTL MODE */
+/* ========================= */
+
+body.rtl-mode{
+  direction:rtl;
+}
+
+/* HEADER */
+/* ========================= */
+/* RTL HEADER FIX */
+/* ========================= */
+
+body.rtl-mode{
+  direction: rtl;
+}
+
+/* HEADER */
+
+body.rtl-mode .header{
+  direction: rtl;
+}
+
+/* NAVIGATION */
+
+body.rtl-mode .nav-links{
+  flex-direction: row-reverse;
+}
+
+/* BUTTONS */
+
+body.rtl-mode .header-buttons{
+  flex-direction: row-reverse;
+}
+
+/* DROPDOWN */
+
+body.rtl-mode .dropdown-menu{
+  left: auto;
+  right: 0;
+}
+
+/* REMOVE WRONG MARGINS */
+
+body.rtl-mode .nav-links a{
+  margin-right: 0;
+  margin-left: 20px;
+}
+
+body.rtl-mode .dropdown{
+  margin-left: 0;
+  margin-right: 20px;
+}
+
+/* HERO */
+
+body.rtl-mode .hero-content{
+  text-align:center;
+}
+
+/* SECTION TITLE */
+
+body.rtl-mode .section-title{
+  text-align:center;
+}
+
+/* PRICING */
+
+body.rtl-mode .pricing-card{
+  text-align:right;
+}
+
+body.rtl-mode .badge{
+  left:auto;
+  right:50%;
+  transform:translateX(50%);
+}
+
+/* FEATURES */
+
+body.rtl-mode .feature-box{
+  text-align:right;
+  border-left:none;
+  border-right:5px solid #b06b3f;
+}
+
+/* FOOTER */
+
+body.rtl-mode .footer-container{
+  direction:rtl;
+  text-align:right;
+}
+
+body.rtl-mode .footer-bottom{
+  flex-direction:row-reverse;
+}
+
+body.rtl-mode .footer-links{
+  flex-direction:row-reverse;
+}
+
+body.rtl-mode .social-icons{
+  justify-content:flex-end;
+}

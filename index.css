@@ -48,12 +48,16 @@
     }
 
     .logo{
-      font-size:40px;
-      font-weight:700;
+      font-size:20px;
+      font: weight 400px;
       font-family:'Playfair Display',serif;
+      white-space: nowrap;
     }
-
-    .logo span{
+     .logo a{
+      text-decoration:none;
+      color:#2b1d16;
+    }
+    .logo a span{
       color:#b87333;
     }
 
@@ -201,7 +205,7 @@
     /* ========================= */
 
     .hero{
-      height:100vh;
+      height:90vh;
 
       background:
       linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
@@ -643,7 +647,104 @@
       }
 
     }
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
 
+body.dark-mode{
+  background:#111;
+  color:#f5f5f5;
+}
+
+/* HEADER */
+
+body.dark-mode .header{
+  background:rgba(20,20,20,0.9);
+  border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+/* LOGO */
+
+body.dark-mode .logo a{
+  color:#fff;
+}
+
+/* NAV LINKS */
+
+body.dark-mode .nav-links a{
+  color:#f5f5f5;
+}
+
+body.dark-mode .dropdown-menu{
+  background:#1f1f1f;
+}
+
+body.dark-mode .dropdown-menu a{
+  color:#fff;
+}
+
+body.dark-mode .dropdown-menu a:hover{
+  background:#333;
+}
+
+/* CARDS */
+
+body.dark-mode .category-card,
+body.dark-mode .testimonial-card{
+  background:#1b1b1b;
+  color:#fff;
+}
+
+body.dark-mode .category-content p,
+body.dark-mode .testimonial-text,
+body.dark-mode .customer-info p,
+body.dark-mode .about-content p{
+  color:#ccc;
+}
+
+/* ABOUT */
+
+body.dark-mode .about-content h2,
+body.dark-mode .section-title h2{
+  color:#fff;
+}
+
+/* FOOTER */
+
+body.dark-mode .footer{
+  background:#000;
+}
+
+/* RTL MODE */
+
+body.rtl-mode{
+  direction:rtl;
+}
+
+body.rtl-mode .nav-links{
+  flex-direction:row-reverse;
+}
+
+body.rtl-mode .header{
+  flex-direction:row-reverse;
+}
+
+body.rtl-mode .hero-content,
+body.rtl-mode .section-title,
+body.rtl-mode .about-content,
+body.rtl-mode .category-content,
+body.rtl-mode .testimonial-card,
+body.rtl-mode .footer{
+  text-align:right;
+}
+
+body.rtl-mode .customer{
+  flex-direction:row-reverse;
+}
+
+body.rtl-mode .footer-bottom{
+  flex-direction:row-reverse;
+}
     /* ========================= */
     /* RESPONSIVE */
     /* ========================= */

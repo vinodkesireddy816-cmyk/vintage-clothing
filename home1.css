@@ -28,16 +28,20 @@
 
       border-bottom:1px solid rgba(184,115,51,0.2);
     }
-
-    .logo{
-      font-size:40px;
-      font-weight:700;
+  .logo{
+      font-size:20px;
+      font: weight 400px;
       font-family:'Playfair Display',serif;
+      white-space: nowrap;
     }
-
-    .logo span{
+     .logo a{
+      text-decoration:none;
+      color:#2b1d16;
+    }
+    .logo a span{
       color:#b87333;
     }
+
 
     /* NAVIGATION */
 
@@ -507,3 +511,142 @@ footer{
     .footer-links a:hover{
       color:#fff;
     }
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+body.dark-mode{
+  background:#111;
+  color:#fff;
+}
+
+/* HEADER */
+
+body.dark-mode .header{
+  background:rgba(15,15,15,0.95);
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+body.dark-mode .logo a{
+  color:#fff;
+}
+
+body.dark-mode .nav-links a{
+  color:#fff;
+}
+
+body.dark-mode .dropdown-menu{
+  background:#1f1f1f;
+}
+
+body.dark-mode .dropdown-menu a{
+  color:#fff;
+}
+
+body.dark-mode .dropdown-menu a:hover{
+  background:#333;
+}
+
+/* FEATURES */
+
+body.dark-mode .features{
+  background:#181818;
+}
+
+body.dark-mode .feature-card{
+  background:#222;
+}
+
+body.dark-mode .feature-card p{
+  color:#ccc;
+}
+
+/* COLLECTION */
+
+body.dark-mode .collection-text p{
+  color:#ccc;
+}
+
+/* CATEGORIES */
+
+body.dark-mode .categories{
+  background:#181818;
+}
+
+/* FOOTER */
+
+body.dark-mode footer{
+  background:#000;
+}
+
+/* BUTTONS */
+
+body.dark-mode .btn{
+  background:#b87333;
+}
+
+body.dark-mode .btn-outline{
+  border:1px solid #fff;
+  color:#fff;
+}
+
+/* ========================= */
+/* RTL MODE */
+/* ========================= */
+
+body.rtl-mode{
+  direction:rtl;
+}
+
+/* HEADER */
+
+body.rtl-mode .header{
+  flex-direction:row-reverse;
+}
+
+/* NAVIGATION */
+
+body.rtl-mode .nav-links{
+  flex-direction:row-reverse;
+}
+
+body.rtl-mode .header-buttons{
+  flex-direction:row-reverse;
+}
+
+/* HERO */
+
+body.rtl-mode .hero-content{
+  text-align:right;
+}
+
+/* COLLECTION */
+
+body.rtl-mode .collection-text{
+  text-align:right;
+}
+
+/* CATEGORY */
+
+body.rtl-mode .category-content{
+  text-align:right;
+}
+
+/* FOOTER */
+
+body.rtl-mode .footer-container{
+  direction:rtl;
+  text-align:right;
+}
+
+body.rtl-mode .footer-bottom{
+  flex-direction:row-reverse;
+}
+
+body.rtl-mode .footer-links{
+  flex-direction:row-reverse;
+}
+
+body.rtl-mode .social-icons{
+  justify-content:flex-end;
+}
