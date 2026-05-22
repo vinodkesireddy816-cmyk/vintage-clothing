@@ -700,7 +700,7 @@ body.rtl-mode .customer{
 
 body.rtl-mode .footer-bottom{
   flex-direction:row-reverse;
-}
+} 
     /* RESPONSIVE */
 
     @media(max-width:991px){
